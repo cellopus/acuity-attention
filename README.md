@@ -1,6 +1,7 @@
 # Acuity Attention
 
-Code for **Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale** (arXiv preprint, 2026), by Meiying Xue, Yu Wang
+Code for **Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale**
+([arXiv:2612.29209](https://arxiv.org/abs/2612.29209), 2026), by Meiying Xue, Yu Wang
 and Bing Zhou.
 
 Attention whose queries and keys are normalized to unit length before the dot
@@ -169,10 +170,14 @@ CPU only; no data, network or GPU needed.
 
 ```bibtex
 @article{xue2026attention,
-  title   = {Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale},
-  author  = {Xue, Meiying and Wang, Yu and Zhou, Bing},
-  journal = {arXiv preprint},
-  year    = {2026}
+  title         = {Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale},
+  author        = {Xue, Meiying and Wang, Yu and Zhou, Bing},
+  journal       = {arXiv preprint arXiv:2612.29209},
+  year          = {2026},
+  eprint        = {2612.29209},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.29209}
 }
 ```
 
